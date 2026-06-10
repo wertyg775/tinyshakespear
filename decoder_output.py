@@ -11,8 +11,7 @@ n_layer = 6
 dropout = 0.2
 device = "mps" if torch.backends.mps.is_available() else "cpu"
 
-# 2. VOCABULARY & MAPPING (Must match your original 'input.txt' vocabulary)
-# Note: If your original dataset had a different vocab, make sure this matches exactly.
+
 with open("input.txt", "r", encoding="utf-8") as f:
     text = f.read()
 chars = sorted(list(set(text)))
