@@ -9,6 +9,7 @@ wheels/
 checkpoints
 *.txt
 *.pt
+!input.txt
 
 # Virtual environments
 .venv
